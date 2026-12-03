@@ -1,7 +1,7 @@
 {
   "artifactVersion": "4.0.0",
   "pipelineVersion": "4.0.0",
-  "generatedAt": "2026-12-02T12:51:14.550Z",
+  "generatedAt": "2026-12-03T17:00:35.568Z",
   "trust": {
     "careerAggregates": {
       "status": "verified",
@@ -29,18 +29,18 @@
         "format": "ODI",
         "filename": "odis_male_json.zip",
         "url": "https://cricsheet.org/downloads/odis_male_json.zip",
-        "sha256": "8f1be5ad77bc65d791e48a079595bc081f9e1a7ed29e2184ff3cb28b3d7bcb62",
-        "bytes": 17862745,
-        "downloadedAt": "2026-12-02T12:51:06.434Z",
+        "sha256": "417e4d5ffd7702fab2970bbd943a09679c5aa21e12670954cda807dd4a1cc7e0",
+        "bytes": 17869812,
+        "downloadedAt": "2026-12-03T17:00:27.160Z",
         "status": "verified"
       },
       {
         "format": "T20I",
         "filename": "t20s_male_json.zip",
         "url": "https://cricsheet.org/downloads/t20s_male_json.zip",
-        "sha256": "3f6bdcf0d1d5d98c483c4ded0775962ee7bbb768374a25ee8ddbf79efc03a39c",
-        "bytes": 14670691,
-        "downloadedAt": "2026-12-02T12:51:08.128Z",
+        "sha256": "623f9a4d8ed5d4b41ddec10321fdd497ca63e3402ba629d0385ad951bf23452d",
+        "bytes": 14682590,
+        "downloadedAt": "2026-12-03T17:00:29.034Z",
         "status": "verified"
       }
     ],
@@ -2305,7 +2305,7 @@
     "sourcePageUrl": "https://cricsheet.org/downloads/",
     "schemaVersion": "1.2.0",
     "schemaVersionsDiscovered": {
-      "1.3.0": 6283
+      "1.3.0": 6287
     }
   },
   "player": {
