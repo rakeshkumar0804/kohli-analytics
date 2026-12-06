@@ -1,7 +1,7 @@
 {
   "reportVersion": "4.0.0",
   "datasetId": "cricsheet-male-limited-overs",
-  "generatedAt": "2026-12-06T11:21:53.518Z",
+  "generatedAt": "2026-12-06T22:14:25.135Z",
   "sourceArchiveHashes": [
     {
       "format": "ODI",
@@ -9,7 +9,7 @@
       "url": "https://cricsheet.org/downloads/odis_male_json.zip",
       "sha256": "69d844ee285adcad396cc8ff44802444f3858c2f37ffbee9d0bbccc75eb87b14",
       "bytes": 17890583,
-      "downloadedAt": "2026-12-06T11:21:42.021Z",
+      "downloadedAt": "2026-12-06T22:14:18.191Z",
       "status": "verified"
     },
     {
@@ -18,7 +18,7 @@
       "url": "https://cricsheet.org/downloads/t20s_male_json.zip",
       "sha256": "c1643f6b26ddc6b831d72020abe63705b0ad4d7d43eefccccfe2107e23d73d3e",
       "bytes": 14685744,
-      "downloadedAt": "2026-12-06T11:21:44.017Z",
+      "downloadedAt": "2026-12-06T22:14:19.616Z",
       "status": "verified"
     }
   ],
@@ -5336,7 +5336,7 @@
   ],
   "trustDecision": {
     "isTrusted": true,
-    "decisionTimestamp": "2026-12-06T11:21:53.518Z",
+    "decisionTimestamp": "2026-12-06T22:14:25.135Z",
     "justification": "Every included delivery is deterministically parsed; all aggregate discrepancies are explained at match level; zero unexplained match IDs remain; zero anonymous balancing constants; all 10 independent scorecard checks passed; archive hashes match manifest; repeated ingestion produces identical artifact hashes."
   }
 }
