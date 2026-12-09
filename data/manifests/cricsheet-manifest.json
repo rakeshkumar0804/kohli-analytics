@@ -7,7 +7,7 @@
   "licenseUrl": "https://cricsheet.org/license/",
   "schemaVersion": "1.1.0",
   "pipelineVersion": "3.0.0",
-  "generatedAt": "2026-12-09T01:09:12.588Z",
+  "generatedAt": "2026-12-09T15:56:32.217Z",
   "player": {
     "canonicalName": "Virat Kohli",
     "cricsheetPersonId": "ba607b88",
@@ -26,7 +26,7 @@
       "url": "https://cricsheet.org/downloads/odis_male_json.zip",
       "sha256": "04f79ced9bfa4ba6d35b2b9952651cd78ff80ee40a3fa0debb3af23c60415791",
       "bytes": 17938413,
-      "downloadedAt": "2026-12-09T01:09:10.306Z",
+      "downloadedAt": "2026-12-09T15:55:39.014Z",
       "status": "verified"
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://cricsheet.org/downloads/t20s_male_json.zip",
       "sha256": "44163f55167cfa71d78f35cc5c8a006f4b43c1d5542c16f1f1767ae7ee5062da",
       "bytes": 14699442,
-      "downloadedAt": "2026-12-09T01:09:12.588Z",
+      "downloadedAt": "2026-12-09T15:56:32.217Z",
       "status": "verified"
     }
   ],
@@ -78,5 +78,5 @@
     "super-8": 1
   },
   "qualityTrusted": true,
-  "ingestedAt": "2026-12-09T01:09:20.551Z"
+  "ingestedAt": "2026-12-09T15:56:40.565Z"
 }
