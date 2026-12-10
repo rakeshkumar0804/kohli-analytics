@@ -1,7 +1,7 @@
 {
   "artifactVersion": "4.0.0",
   "pipelineVersion": "4.0.0",
-  "generatedAt": "2026-12-09T15:56:41.869Z",
+  "generatedAt": "2026-12-10T17:41:30.395Z",
   "trust": {
     "careerAggregates": {
       "status": "verified",
@@ -31,7 +31,7 @@
         "url": "https://cricsheet.org/downloads/odis_male_json.zip",
         "sha256": "04f79ced9bfa4ba6d35b2b9952651cd78ff80ee40a3fa0debb3af23c60415791",
         "bytes": 17938413,
-        "downloadedAt": "2026-12-09T15:55:39.014Z",
+        "downloadedAt": "2026-12-10T17:41:19.745Z",
         "status": "verified"
       },
       {
@@ -40,7 +40,7 @@
         "url": "https://cricsheet.org/downloads/t20s_male_json.zip",
         "sha256": "44163f55167cfa71d78f35cc5c8a006f4b43c1d5542c16f1f1767ae7ee5062da",
         "bytes": 14699442,
-        "downloadedAt": "2026-12-09T15:56:32.217Z",
+        "downloadedAt": "2026-12-10T17:41:22.139Z",
         "status": "verified"
       }
     ],
