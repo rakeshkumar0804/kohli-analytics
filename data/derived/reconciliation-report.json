@@ -1,24 +1,24 @@
 {
   "reportVersion": "4.0.0",
   "datasetId": "cricsheet-male-limited-overs",
-  "generatedAt": "2026-12-10T17:41:30.394Z",
+  "generatedAt": "2026-12-11T18:59:21.420Z",
   "sourceArchiveHashes": [
     {
       "format": "ODI",
       "filename": "odis_male_json.zip",
       "url": "https://cricsheet.org/downloads/odis_male_json.zip",
-      "sha256": "04f79ced9bfa4ba6d35b2b9952651cd78ff80ee40a3fa0debb3af23c60415791",
-      "bytes": 17938413,
-      "downloadedAt": "2026-12-10T17:41:19.745Z",
+      "sha256": "002d753e229654691f416375e1164325fb0567ae83df3edc5fc0af60d713cc9b",
+      "bytes": 17965477,
+      "downloadedAt": "2026-12-11T18:59:11.631Z",
       "status": "verified"
     },
     {
       "format": "T20I",
       "filename": "t20s_male_json.zip",
       "url": "https://cricsheet.org/downloads/t20s_male_json.zip",
-      "sha256": "44163f55167cfa71d78f35cc5c8a006f4b43c1d5542c16f1f1767ae7ee5062da",
-      "bytes": 14699442,
-      "downloadedAt": "2026-12-10T17:41:22.139Z",
+      "sha256": "5e53926ff6280053986c527684d2c1ce2b7af59657e5bf99bc7e144a54850ab5",
+      "bytes": 14714936,
+      "downloadedAt": "2026-12-11T18:59:13.961Z",
       "status": "verified"
     }
   ],
@@ -30,7 +30,7 @@
       "1.3.0"
     ],
     "corpusDistribution": {
-      "1.3.0": 6302
+      "1.3.0": 6310
     }
   },
   "parserAndModelVersions": {
@@ -5336,7 +5336,7 @@
   ],
   "trustDecision": {
     "isTrusted": true,
-    "decisionTimestamp": "2026-12-10T17:41:30.395Z",
+    "decisionTimestamp": "2026-12-11T18:59:21.420Z",
     "justification": "Every included delivery is deterministically parsed; all aggregate discrepancies are explained at match level; zero unexplained match IDs remain; zero anonymous balancing constants; all 10 independent scorecard checks passed; archive hashes match manifest; repeated ingestion produces identical artifact hashes."
   }
 }
