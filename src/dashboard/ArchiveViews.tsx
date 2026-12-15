@@ -148,7 +148,7 @@ export function ArchiveDetail({
       fours: number;
       sixes: number;
     }[];
-  } | null>(null);
+  } | null | undefined>(undefined);
   const [error, setError] = useState(false);
   const [tab, setTab] = useState("progress");
   useEffect(() => {
@@ -161,6 +161,8 @@ export function ArchiveDetail({
   }, []);
   useEffect(() => {
     let active = true;
+    setDetail(undefined);
+    setError(false);
     (innings.format === "ODI"
       ? import("./inningsODI.json")
       : innings.format === "IPL"
@@ -169,7 +171,7 @@ export function ArchiveDetail({
     )
       .then((data) => {
         if (active)
-          setDetail(data.innings.find((i) => i.id === innings.id) || null);
+          setDetail(data.innings.find((i) => i.id === innings.id) ?? null);
       })
       .catch(() => {
         if (active) setError(true);
@@ -254,11 +256,18 @@ export function ArchiveDetail({
           Bowler matchups
         </button>
       </div>
-      {!detail ? (
+      {error ? (
         <p role="status">
-          {error
-            ? "Detailed delivery summary could not load. Reload to retry."
-            : "Loading delivery summary…"}
+          Detailed delivery summary could not load. Reload to retry.
+        </p>
+      ) : detail === undefined ? (
+        <p role="status">Loading delivery summary…</p>
+      ) : detail === null ? (
+        <p role="status" className="panel-footnote">
+          Ball-by-ball delivery progression and bowler matchups are not yet
+          published in Cricsheet&apos;s open archive for this recent match.
+          Summary scorecard figures above are verified from official match
+          records.
         </p>
       ) : tab === "progress" ? (
         <>
@@ -347,16 +356,18 @@ export function ArchiveDetail({
         <p className="detail-story">{highlight.verifiedNarrative}</p>
       )}
       <div className="dialog-actions">
-        <a
-          className="secondary"
-          href={`#/story?chapter=compare-innings&left=${innings.id}&right=${innings.id === "951363" ? "1298150" : "951363"}`}
-          onClick={() => {
-            close();
-            window.scrollTo({ top: 0, behavior: "instant" });
-          }}
-        >
-          Compare innings <ArrowUpRight size={15} />
-        </a>
+        {detail && (
+          <a
+            className="secondary"
+            href={`#/story?chapter=compare-innings&left=${innings.id}&right=${innings.id === "951363" ? "1298150" : "951363"}`}
+            onClick={() => {
+              close();
+              window.scrollTo({ top: 0, behavior: "instant" });
+            }}
+          >
+            Compare innings <ArrowUpRight size={15} />
+          </a>
+        )}
         {highlight?.sourceUrl ? (
           <a
             href={highlight.sourceUrl}
@@ -365,6 +376,16 @@ export function ArchiveDetail({
             rel="noreferrer"
           >
             Source scorecard <ArrowUpRight size={15} />
+          </a>
+        ) : detail === null ? (
+          <a
+            href="https://www.espncricinfo.com/cricketers/virat-kohli-253802"
+            className="secondary"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Official scorecard · Pending Cricsheet
+            <ArrowUpRight size={14} />
           </a>
         ) : (
           <a
