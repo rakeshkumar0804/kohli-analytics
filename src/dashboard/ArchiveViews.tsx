@@ -356,18 +356,16 @@ export function ArchiveDetail({
         <p className="detail-story">{highlight.verifiedNarrative}</p>
       )}
       <div className="dialog-actions">
-        {detail && (
-          <a
-            className="secondary"
-            href={`#/story?chapter=compare-innings&left=${innings.id}&right=${innings.id === "951363" ? "1298150" : "951363"}`}
-            onClick={() => {
-              close();
-              window.scrollTo({ top: 0, behavior: "instant" });
-            }}
-          >
-            Compare innings <ArrowUpRight size={15} />
-          </a>
-        )}
+        <a
+          className="secondary"
+          href={`#/story?chapter=compare-innings&left=${innings.id}&right=${innings.id === "951363" ? "1298150" : "951363"}`}
+          onClick={() => {
+            close();
+            window.scrollTo({ top: 0, behavior: "instant" });
+          }}
+        >
+          Compare innings <ArrowUpRight size={15} />
+        </a>
         {highlight?.sourceUrl ? (
           <a
             href={highlight.sourceUrl}

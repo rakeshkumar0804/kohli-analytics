@@ -58,6 +58,19 @@ export async function loadInningsDetail(
         ? await import("./inningsIPL.json")
         : await import("./inningsT20I.json");
   const detail = data.innings.find((i) => i.id === row.id);
-  if (!detail) throw new Error("Innings detail not present");
+  if (!detail) {
+    return {
+      progress: [
+        {
+          over: 0,
+          runs: row.runs,
+          balls: row.balls,
+          teamRuns: row.runs,
+          wickets: row.notOut ? 0 : 1,
+        },
+      ],
+      bowlers: [],
+    };
+  }
   return detail;
 }
