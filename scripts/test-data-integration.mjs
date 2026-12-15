@@ -364,23 +364,23 @@ test('Data Integration & Independent Oracle Suite', async (t) => {
     assert.equal(artifact.trust.clutchIndex.status, 'calibration-pending', 'clutchIndex.status must be calibration-pending');
 
     assert.ok(artifact.coverage, 'Artifact must have coverage metadata');
-    assert.equal(artifact.coverage.referenceMatches, 447);
+    assert.equal(artifact.coverage.referenceMatches, 448);
     assert.equal(artifact.coverage.archiveMatches, 436);
-    assert.equal(artifact.coverage.missingMatches, 11);
-    assert.equal(artifact.coverage.matchCoveragePercent, Number(((436 / 447) * 100).toFixed(2)));
+    assert.equal(artifact.coverage.missingMatches, 12);
+    assert.equal(artifact.coverage.matchCoveragePercent, Number(((436 / 448) * 100).toFixed(2)));
 
-    assert.equal(artifact.coverage.referenceBattingInnings, 426);
+    assert.equal(artifact.coverage.referenceBattingInnings, 427);
     assert.equal(artifact.coverage.archiveBattingInnings, 419);
-    assert.equal(artifact.coverage.missingBattingInnings, 7);
-    assert.equal(artifact.coverage.inningsCoveragePercent, Number(((419 / 426) * 100).toFixed(2)));
+    assert.equal(artifact.coverage.missingBattingInnings, 8);
+    assert.equal(artifact.coverage.inningsCoveragePercent, Number(((419 / 427) * 100).toFixed(2)));
 
     // Format specific coverage
-    assert.equal(artifact.coverage.formats.ODI.referenceMatches, 322);
+    assert.equal(artifact.coverage.formats.ODI.referenceMatches, 323);
     assert.equal(artifact.coverage.formats.ODI.archiveMatches, 318);
-    assert.equal(artifact.coverage.formats.ODI.missingMatches, 4);
-    assert.equal(artifact.coverage.formats.ODI.referenceInnings, 309);
+    assert.equal(artifact.coverage.formats.ODI.missingMatches, 5);
+    assert.equal(artifact.coverage.formats.ODI.referenceInnings, 310);
     assert.equal(artifact.coverage.formats.ODI.archiveInnings, 307);
-    assert.equal(artifact.coverage.formats.ODI.missingInnings, 2);
+    assert.equal(artifact.coverage.formats.ODI.missingInnings, 3);
 
     assert.equal(artifact.coverage.formats.T20I.referenceMatches, 125);
     assert.equal(artifact.coverage.formats.T20I.archiveMatches, 118);
@@ -396,10 +396,10 @@ test('Data Integration & Independent Oracle Suite', async (t) => {
       ...(missingFixtures.formats.ODI?.missingMatches || []),
       ...(missingFixtures.formats.T20I?.missingMatches || []),
     ];
-    assert.equal(allMissing.length, 12, 'Total missing match fixtures in catalog (11 official + 1 abandoned no-toss)');
+    assert.equal(allMissing.length, 13, 'Total missing match fixtures in catalog (12 official + 1 abandoned no-toss)');
 
     const officialMissing = allMissing.filter((m) => m.officialPlayerAppearance);
-    assert.equal(officialMissing.length, 11, 'Must have exactly 11 official missing matches');
+    assert.equal(officialMissing.length, 12, 'Must have exactly 12 official missing matches');
 
     // 1. Assert scorecard fixtures contain zero delivery objects or situational model properties
     for (const m of allMissing) {
@@ -467,11 +467,11 @@ test('Data Integration & Independent Oracle Suite', async (t) => {
     assert.equal(artifact.provenance.parserVersion, '4.0.0');
     assert.equal(artifact.provenance.modelVersion, '5-band-rrr-v2');
     assert.equal(artifact.provenance.matchCounts.totalArchiveMatches, 436);
-    assert.equal(artifact.provenance.matchCounts.referenceMatches, 447);
-    assert.equal(artifact.provenance.matchCounts.unavailableMatches, 11);
+    assert.equal(artifact.provenance.matchCounts.referenceMatches, 448);
+    assert.equal(artifact.provenance.matchCounts.unavailableMatches, 12);
     assert.equal(artifact.provenance.inningsCounts.totalArchiveInnings, 419);
-    assert.equal(artifact.provenance.inningsCounts.referenceInnings, 426);
-    assert.equal(artifact.provenance.inningsCounts.unavailableInnings, 7);
+    assert.equal(artifact.provenance.inningsCounts.referenceInnings, 427);
+    assert.equal(artifact.provenance.inningsCounts.unavailableInnings, 8);
   });
 
   await t.test('Integration 18: Pressure Map View-Model Native 5-Level Preserved', () => {
@@ -629,26 +629,26 @@ test('Data Integration & Independent Oracle Suite', async (t) => {
     }
   });
 
-  await t.test('Integration 26: Forensic ODI Population Ledger & Invariants (309 = 307 archive + 2 missing)', () => {
+  await t.test('Integration 26: Forensic ODI Population Ledger & Invariants (310 = 307 archive + 3 missing)', () => {
     const calReportJsonPath = path.join(ROOT_DIR, 'data', 'derived', 'clutch-calibration-report.json');
     const calReport = JSON.parse(fs.readFileSync(calReportJsonPath, 'utf8'));
 
     // Format-level baseline scope checks
     assert.equal(calReport.formats.ODI.archiveCoveredBaselineAverage, 57.97);
-    assert.equal(calReport.formats.ODI.fullCareerVerifiedAverage, 58.22);
+    assert.equal(calReport.formats.ODI.fullCareerVerifiedAverage, 58.52);
     assert.equal(calReport.formats.ODI.archiveCoveredMatches, 318);
-    assert.equal(calReport.formats.ODI.fullCareerMatches, 322);
+    assert.equal(calReport.formats.ODI.fullCareerMatches, 323);
     assert.equal(calReport.formats.ODI.archiveCoveredBattedInnings, 307);
-    assert.equal(calReport.formats.ODI.fullCareerBattedInnings, 309);
-    assert.equal(calReport.formats.ODI.missingMatchesCount, 4);
-    assert.equal(calReport.formats.ODI.missingBattedInningsCount, 2);
+    assert.equal(calReport.formats.ODI.fullCareerBattedInnings, 310);
+    assert.equal(calReport.formats.ODI.missingMatchesCount, 5);
+    assert.equal(calReport.formats.ODI.missingBattedInningsCount, 3);
     assert.equal(calReport.formats.ODI.missingDnbMatchesCount, 2);
 
     // Invariants
-    assert.equal(calReport.formats.ODI.archiveCoveredBattedInnings + calReport.formats.ODI.missingBattedInningsCount, 309);
-    assert.equal(calReport.formats.ODI.archiveCoveredMatches + calReport.formats.ODI.missingMatchesCount, 322);
-    assert.equal(calReport.formats.ODI.fullCareerDismissals + calReport.formats.ODI.fullCareerNotOuts, 309);
-    assert.equal(261 + 48, 309);
+    assert.equal(calReport.formats.ODI.archiveCoveredBattedInnings + calReport.formats.ODI.missingBattedInningsCount, 310);
+    assert.equal(calReport.formats.ODI.archiveCoveredMatches + calReport.formats.ODI.missingMatchesCount, 323);
+    assert.equal(calReport.formats.ODI.fullCareerDismissals + calReport.formats.ODI.fullCareerNotOuts, 310);
+    assert.equal(262 + 48, 310);
     assert.equal(calReport.formats.ODI.archiveCoveredDismissals + calReport.formats.ODI.archiveCoveredNotOuts, 307);
     assert.equal(260 + 47, 307);
 
@@ -657,7 +657,7 @@ test('Data Integration & Independent Oracle Suite', async (t) => {
     assert.ok(fs.existsSync(missingFixturePath));
     const missingFixture = JSON.parse(fs.readFileSync(missingFixturePath, 'utf8'));
     const odiMissing = missingFixture.formats.ODI.missingMatches;
-    assert.equal(odiMissing.length, 4);
+    assert.equal(odiMissing.length, 5);
 
     const m5060 = odiMissing.find((m) => m.matchId === '5060');
     assert.ok(m5060);

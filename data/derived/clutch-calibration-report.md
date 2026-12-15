@@ -2,7 +2,7 @@
 
 - **Model Version**: `1.0.0-model-spec`
 - **Status**: `calibration-blocked`
-- **Generated At**: `2026-11-26T12:11:06.948Z`
+- **Generated At**: `2026-12-15T17:34:04.098Z`
 - **Player**: Virat Kohli
 - **Baseline Definition**: `Self-relative descriptive model against archive-covered format baseline averages (ODI: 58.34 across 311 archive matches; T20I: 48.33 across 118 matches). Cross-player calibration blocked due to single-player scope.`
 - **Publication Allowed**: `false`
@@ -48,7 +48,7 @@ $$\text{score} = 50 + 50 \times \tanh\left(\frac{\text{splitAvg} - \text{baseAvg
 ### ODI Format Component Accounting
 
 - **Archive-Covered Baseline Average**: **57.97** (15073 runs / 260 dismissals across 318 matches, 307 batted innings)
-- **Phase 1 Full-Career Verified Average**: **58.22** (15195 runs / 261 dismissals across 322 matches, 309 batted innings)
+- **Phase 1 Full-Career Verified Average**: **58.52** (15331 runs / 262 dismissals across 323 matches, 310 batted innings)
 - *Scope Rationale*: Situational splits within the delivery dataset are evaluated against the archive-covered baseline average to prevent delivery-subset mismatch.
 
 | Component | Innings | Balls | Runs | Dismissals | Split Avg | Baseline Avg | Ratio | Tanh Score (0-100) | Min Req | Status |

@@ -896,7 +896,11 @@ export function OverviewContent({
   const verifiedRecent = latestVerifiedInnings.filter(
     (i) => format === "ALL" || i.format === format,
   );
-  const recent = [...verifiedRecent, ...rows].slice(0, 5);
+  const verifiedIds = new Set(verifiedRecent.map((i) => i.id));
+  const recent = [
+    ...verifiedRecent,
+    ...rows.filter((i) => !verifiedIds.has(i.id)),
+  ].slice(0, 5);
   const chase = rows.filter((i) => i.innings === 2);
   const cs = summarize(chase);
   const featured =

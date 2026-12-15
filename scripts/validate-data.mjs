@@ -55,7 +55,7 @@ const expectedOpponents = {
   'New Zealand': { matches: 60, innings: 73, notOuts: 6, dismissals: 67, runs: 3167, avg: 47.26, centuries: 10, fifties: 16, highScore: '211' },
   Pakistan: { matches: 28, innings: 28, notOuts: 8, dismissals: 20, runs: 1270, avg: 63.50, centuries: 4, fifties: 7, highScore: '183' },
   'South Africa': { matches: 64, innings: 73, notOuts: 12, dismissals: 61, runs: 3608, avg: 59.14, centuries: 10, fifties: 17, highScore: '254*' },
-  'Sri Lanka': { matches: 75, innings: 79, notOuts: 14, dismissals: 65, runs: 4076, avg: 62.70, centuries: 15, fifties: 18, highScore: '243' },
+  'Sri Lanka': { matches: 76, innings: 80, notOuts: 14, dismissals: 66, runs: 4212, avg: 63.82, centuries: 16, fifties: 18, highScore: '243' },
   'West Indies': { matches: 74, innings: 76, notOuts: 11, dismissals: 65, runs: 3989, avg: 61.37, centuries: 13, fifties: 23, highScore: '200' },
   Zimbabwe: { matches: 11, innings: 8, notOuts: 2, dismissals: 6, runs: 305, avg: 50.83, centuries: 1, fifties: 1, highScore: '115*' },
 };
@@ -114,17 +114,17 @@ assert(careerStats.test.sixes === 30, `Test sixes expected 30, got ${careerStats
 assert(careerStats.test.catches === 121, `Test catches expected 121, got ${careerStats.test.catches}`);
 assert(careerStats.test.ballsFaced === 16608, `Test ballsFaced expected 16608, got ${careerStats.test.ballsFaced}`);
 // ODI
-assert(careerStats.odi.matches === 322, `ODI matches expected 322, got ${careerStats.odi.matches}`);
-assert(careerStats.odi.innings === 309, `ODI innings expected 309, got ${careerStats.odi.innings}`);
+assert(careerStats.odi.matches === 323, `ODI matches expected 323, got ${careerStats.odi.matches}`);
+assert(careerStats.odi.innings === 310, `ODI innings expected 310, got ${careerStats.odi.innings}`);
 assert(careerStats.odi.notOuts === 48, `ODI notOuts expected 48, got ${careerStats.odi.notOuts}`);
-assert(careerStats.odi.runs === 15195, `ODI runs expected 15195, got ${careerStats.odi.runs}`);
-assert(careerStats.odi.centuries === 55, `ODI centuries expected 55, got ${careerStats.odi.centuries}`);
+assert(careerStats.odi.runs === 15331, `ODI runs expected 15331, got ${careerStats.odi.runs}`);
+assert(careerStats.odi.centuries === 56, `ODI centuries expected 56, got ${careerStats.odi.centuries}`);
 assert(careerStats.odi.fifties === 80, `ODI fifties expected 80, got ${careerStats.odi.fifties}`);
 assert(careerStats.odi.ducks === 20, `ODI ducks expected 20, got ${careerStats.odi.ducks}`);
-assert(careerStats.odi.fours === 1416, `ODI fours expected 1416, got ${careerStats.odi.fours}`);
-assert(careerStats.odi.sixes === 182, `ODI sixes expected 182, got ${careerStats.odi.sixes}`);
+assert(careerStats.odi.fours === 1430, `ODI fours expected 1430, got ${careerStats.odi.fours}`);
+assert(careerStats.odi.sixes === 188, `ODI sixes expected 188, got ${careerStats.odi.sixes}`);
 assert(careerStats.odi.catches === 169, `ODI catches expected 169, got ${careerStats.odi.catches}`);
-assert(careerStats.odi.ballsFaced === 16080, `ODI ballsFaced expected 16080, got ${careerStats.odi.ballsFaced}`);
+assert(careerStats.odi.ballsFaced === 16176, `ODI ballsFaced expected 16176, got ${careerStats.odi.ballsFaced}`);
 // T20I
 assert(careerStats.t20i.matches === 125, `T20I matches expected 125, got ${careerStats.t20i.matches}`);
 assert(careerStats.t20i.innings === 117, `T20I innings expected 117, got ${careerStats.t20i.innings}`);
@@ -155,18 +155,18 @@ const combinedSixes = careerStats.test.sixes + careerStats.odi.sixes + careerSta
 const combinedCatches = careerStats.test.catches + careerStats.odi.catches + careerStats.t20i.catches;
 
 // Assert component sums match expected combined totals
-assert(combinedMatches === 570, `Combined matches: 123+322+125 expected 570, got ${combinedMatches}`);
-assert(combinedInnings === 636, `Combined innings: 210+309+117 expected 636, got ${combinedInnings}`);
+assert(combinedMatches === 571, `Combined matches: 123+323+125 expected 571, got ${combinedMatches}`);
+assert(combinedInnings === 637, `Combined innings: 210+310+117 expected 637, got ${combinedInnings}`);
 assert(combinedNotOuts === 92, `Combined notOuts: 13+48+31 expected 92, got ${combinedNotOuts}`);
-assert(combinedDismissals === 544, `Combined dismissals: 636-92 expected 544, got ${combinedDismissals}`);
-assert(combinedRuns === 28613, `Combined runs: 9230+15195+4188 expected 28613, got ${combinedRuns}`);
-assert(combinedAvg === 52.60, `Combined average: 28613/544 expected 52.60, got ${combinedAvg}`);
-assert(combinedBallsFaced === 35744, `Combined ballsFaced: 16608+16080+3056 expected 35744, got ${combinedBallsFaced}`);
-assert(combinedCenturies === 86, `Combined centuries: 30+55+1 expected 86, got ${combinedCenturies}`);
+assert(combinedDismissals === 545, `Combined dismissals: 637-92 expected 545, got ${combinedDismissals}`);
+assert(combinedRuns === 28749, `Combined runs: 9230+15331+4188 expected 28749, got ${combinedRuns}`);
+assert(combinedAvg === 52.75, `Combined average: 28749/545 expected 52.75, got ${combinedAvg}`);
+assert(combinedBallsFaced === 35840, `Combined ballsFaced: 16608+16176+3056 expected 35840, got ${combinedBallsFaced}`);
+assert(combinedCenturies === 87, `Combined centuries: 30+56+1 expected 87, got ${combinedCenturies}`);
 assert(combinedFifties === 149, `Combined fifties: 31+80+38 expected 149, got ${combinedFifties}`);
 assert(combinedDucks === 42, `Combined ducks: 15+20+7 expected 42, got ${combinedDucks}`);
-assert(combinedFours === 2812, `Combined fours: 1027+1416+369 expected 2812, got ${combinedFours}`);
-assert(combinedSixes === 336, `Combined sixes: 30+182+124 expected 336, got ${combinedSixes}`);
+assert(combinedFours === 2826, `Combined fours: 1027+1430+369 expected 2826, got ${combinedFours}`);
+assert(combinedSixes === 342, `Combined sixes: 30+188+124 expected 342, got ${combinedSixes}`);
 assert(combinedCatches === 344, `Combined catches: 121+169+54 expected 344, got ${combinedCatches}`);
 
 // Assert careerStats.overall matches component sums exactly
