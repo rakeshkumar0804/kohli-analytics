@@ -1,7 +1,7 @@
 {
   "artifactVersion": "4.0.0",
   "pipelineVersion": "4.0.0",
-  "generatedAt": "2026-12-15T17:34:07.393Z",
+  "generatedAt": "2026-12-25T18:20:25.611Z",
   "trust": {
     "careerAggregates": {
       "status": "verified",
@@ -55,15 +55,15 @@
     },
     "matchCounts": {
       "totalArchiveMatches": 436,
-      "referenceMatches": 448,
-      "unavailableMatches": 12,
-      "matchCoveragePercent": 97.32
+      "referenceMatches": 450,
+      "unavailableMatches": 14,
+      "matchCoveragePercent": 96.89
     },
     "inningsCounts": {
       "totalArchiveInnings": 419,
-      "referenceInnings": 427,
-      "unavailableInnings": 8,
-      "inningsCoveragePercent": 98.13
+      "referenceInnings": 429,
+      "unavailableInnings": 10,
+      "inningsCoveragePercent": 97.67
     },
     "pressureInclusionAccounting": {
       "ODI": {
@@ -2316,24 +2316,24 @@
     }
   },
   "coverage": {
-    "referenceMatches": 448,
+    "referenceMatches": 450,
     "archiveMatches": 436,
-    "missingMatches": 12,
-    "matchCoveragePercent": 97.32,
-    "referenceBattingInnings": 427,
+    "missingMatches": 14,
+    "matchCoveragePercent": 96.89,
+    "referenceBattingInnings": 429,
     "archiveBattingInnings": 419,
-    "missingBattingInnings": 8,
-    "inningsCoveragePercent": 98.13,
+    "missingBattingInnings": 10,
+    "inningsCoveragePercent": 97.67,
     "formats": {
       "ODI": {
-        "referenceMatches": 323,
+        "referenceMatches": 325,
         "archiveMatches": 318,
-        "missingMatches": 5,
-        "matchCoveragePercent": 98.45,
-        "referenceInnings": 310,
+        "missingMatches": 7,
+        "matchCoveragePercent": 97.85,
+        "referenceInnings": 312,
         "archiveInnings": 307,
-        "missingInnings": 3,
-        "inningsCoveragePercent": 99.03
+        "missingInnings": 5,
+        "inningsCoveragePercent": 98.4
       },
       "T20I": {
         "referenceMatches": 125,
@@ -3661,22 +3661,22 @@
     "ODI": {
       "format": "ODI",
       "referenceAggregates": {
-        "matches": 323,
-        "innings": 310,
-        "notOuts": 48,
-        "dismissals": 262,
-        "runs": 15331,
-        "ballsFaced": 16176,
-        "centuries": 56,
+        "matches": 325,
+        "innings": 312,
+        "notOuts": 49,
+        "dismissals": 263,
+        "runs": 15449,
+        "ballsFaced": 16299,
+        "centuries": 57,
         "fifties": 80,
         "ducks": 20,
-        "fours": 1430,
+        "fours": 1440,
         "sixes": 188,
-        "average": 58.52,
+        "average": 58.74,
         "strikeRate": 94.78,
         "highScore": 183,
-        "cutoffDate": "2026-12-13",
-        "cutoffEvent": "vs Sri Lanka 1st ODI (Visakhapatnam)"
+        "cutoffDate": "2026-12-19",
+        "cutoffEvent": "vs Sri Lanka 3rd ODI (Ahmedabad)"
       },
       "derivedTotals": {
         "matchesParticipated": 318,
@@ -3695,6 +3695,70 @@
         "sixes": 182
       },
       "missingReferenceMatches": [
+        {
+          "matchId": "5065",
+          "date": "2026-12-19",
+          "opponent": "Sri Lanka",
+          "event": "Sri Lanka tour of India 2026 (3rd ODI)",
+          "venue": "Narendra Modi Stadium, Ahmedabad",
+          "participated": true,
+          "batted": true,
+          "dnb": false,
+          "inningsNumber": 2,
+          "battingPosition": 3,
+          "runs": 107,
+          "ballsFaced": 111,
+          "dismissalStatus": "not out",
+          "dismissalKind": "not out",
+          "dismissalDetail": "not out",
+          "fours": 9,
+          "sixes": 0,
+          "centuries": 1,
+          "fifties": 0,
+          "ducks": 0,
+          "notOuts": 1,
+          "dismissals": 0,
+          "includedInBattingAggregates": true,
+          "tossOccurred": true,
+          "playingXIConfirmed": true,
+          "officialPlayerAppearance": true,
+          "countsTowardCareerMatches": true,
+          "careerMatchContribution": 1,
+          "scorecardUrl": "https://www.espncricinfo.com/series/sri-lanka-tour-of-india-2026/india-vs-sri-lanka-3rd-odi/full-scorecard",
+          "cricsheetAvailabilityProof": "Match played 2026-12-19; not yet published in Cricsheet odis_male_json.zip"
+        },
+        {
+          "matchId": "5064",
+          "date": "2026-12-16",
+          "opponent": "Sri Lanka",
+          "event": "Sri Lanka tour of India 2026 (2nd ODI)",
+          "venue": "M. Chinnaswamy Stadium, Bengaluru",
+          "participated": true,
+          "batted": true,
+          "dnb": false,
+          "inningsNumber": 1,
+          "battingPosition": 3,
+          "runs": 11,
+          "ballsFaced": 12,
+          "dismissalStatus": "dismissed",
+          "dismissalKind": "caught",
+          "dismissalDetail": "c Dunith Wellalage b Dilshan Madushanka",
+          "fours": 1,
+          "sixes": 0,
+          "centuries": 0,
+          "fifties": 0,
+          "ducks": 0,
+          "notOuts": 0,
+          "dismissals": 1,
+          "includedInBattingAggregates": true,
+          "tossOccurred": true,
+          "playingXIConfirmed": true,
+          "officialPlayerAppearance": true,
+          "countsTowardCareerMatches": true,
+          "careerMatchContribution": 1,
+          "scorecardUrl": "https://www.espncricinfo.com/series/sri-lanka-tour-of-india-2026/india-vs-sri-lanka-2nd-odi/full-scorecard",
+          "cricsheetAvailabilityProof": "Match played 2026-12-16; not yet published in Cricsheet odis_male_json.zip"
+        },
         {
           "matchId": "5063",
           "date": "2026-12-13",
@@ -3900,81 +3964,90 @@
       "metricsLedger": [
         {
           "metric": "matches",
-          "referenceTarget": 323,
+          "referenceTarget": 325,
           "includedArchive": 318,
-          "unavailableReferenceMatches": 5,
+          "unavailableReferenceMatches": 7,
           "verifiedMatchCorrections": 0,
           "contributingMatchIds": [
+            "5065 (2026-12-19 vs Sri Lanka)",
+            "5064 (2026-12-16 vs Sri Lanka)",
             "5063 (2026-12-13 vs Sri Lanka)",
             "5060 (2026-11-10 vs New Zealand)",
             "1144510 (2019-06-22 vs Afghanistan)",
             "1384390 (2023-10-11 vs Afghanistan)",
             "710305 (2014-03-05 vs Afghanistan)"
           ],
-          "explanation": "5 official player appearances absent from Cricsheet archive",
-          "equationSum": 323,
+          "explanation": "7 official player appearances absent from Cricsheet archive",
+          "equationSum": 325,
           "isEquationBalanced": true,
           "status": "resolved-reconciled"
         },
         {
           "metric": "innings",
-          "referenceTarget": 310,
+          "referenceTarget": 312,
           "includedArchive": 307,
-          "unavailableReferenceMatches": 3,
+          "unavailableReferenceMatches": 5,
           "verifiedMatchCorrections": 0,
           "contributingMatchIds": [
+            "5065 (2026-12-19 vs Sri Lanka)",
+            "5064 (2026-12-16 vs Sri Lanka)",
             "5063 (2026-12-13 vs Sri Lanka)",
             "1144510 (2019-06-22 vs Afghanistan)",
             "1384390 (2023-10-11 vs Afghanistan)"
           ],
-          "explanation": "3 batted innings in missing matches (2 were official DNB appearances)",
-          "equationSum": 310,
+          "explanation": "5 batted innings in missing matches (2 were official DNB appearances)",
+          "equationSum": 312,
           "isEquationBalanced": true,
           "status": "resolved-reconciled"
         },
         {
           "metric": "runs",
-          "referenceTarget": 15331,
+          "referenceTarget": 15449,
           "includedArchive": 15073,
-          "unavailableReferenceMatches": 258,
+          "unavailableReferenceMatches": 376,
           "verifiedMatchCorrections": 0,
           "contributingMatchIds": [
+            "5065: 107r (2026-12-19)",
+            "5064: 11r (2026-12-16)",
             "5063: 136r (2026-12-13)",
             "1144510: 67r (2019-06-22)",
             "1384390: 55r (2023-10-11)"
           ],
-          "explanation": "Sum of missing scores (136 + 67 + 55 = 258 runs)",
-          "equationSum": 15331,
+          "explanation": "Sum of missing scores (107 + 11 + 136 + 67 + 55 = 376 runs)",
+          "equationSum": 15449,
           "isEquationBalanced": true,
           "status": "resolved-reconciled"
         },
         {
           "metric": "ballsFaced",
-          "referenceTarget": 16176,
+          "referenceTarget": 16299,
           "includedArchive": 15961,
-          "unavailableReferenceMatches": 215,
+          "unavailableReferenceMatches": 338,
           "verifiedMatchCorrections": 0,
           "contributingMatchIds": [
+            "5065: 111b (2026-12-19)",
+            "5064: 12b (2026-12-16)",
             "5063: 96b (2026-12-13)",
             "1144510: 63b (2019-06-22)",
             "1384390: 56b (2023-10-11)"
           ],
-          "explanation": "Sum of balls faced in missing innings (96 + 63 + 56 = 215 balls)",
-          "equationSum": 16176,
+          "explanation": "Sum of balls faced in missing innings (111 + 12 + 96 + 63 + 56 = 338 balls)",
+          "equationSum": 16299,
           "isEquationBalanced": true,
           "status": "resolved-reconciled"
         },
         {
           "metric": "centuries",
-          "referenceTarget": 56,
+          "referenceTarget": 57,
           "includedArchive": 55,
-          "unavailableReferenceMatches": 1,
+          "unavailableReferenceMatches": 2,
           "verifiedMatchCorrections": 0,
           "contributingMatchIds": [
+            "5065: 100 (2026-12-19)",
             "5063: 100 (2026-12-13)"
           ],
-          "explanation": "1 centuries in missing matches",
-          "equationSum": 56,
+          "explanation": "2 centuries in missing matches",
+          "equationSum": 57,
           "isEquationBalanced": true,
           "status": "resolved-reconciled"
         },
@@ -4007,17 +4080,19 @@
         },
         {
           "metric": "fours",
-          "referenceTarget": 1430,
+          "referenceTarget": 1440,
           "includedArchive": 1405,
-          "unavailableReferenceMatches": 25,
+          "unavailableReferenceMatches": 35,
           "verifiedMatchCorrections": 0,
           "contributingMatchIds": [
+            "5065: 9x4 (2026-12-19)",
+            "5064: 1x4 (2026-12-16)",
             "5063: 14x4 (2026-12-13)",
             "1144510: 5x4 (2019-06-22)",
             "1384390: 6x4 (2023-10-11)"
           ],
-          "explanation": "Fours in missing matches (25)",
-          "equationSum": 1430,
+          "explanation": "Fours in missing matches (35)",
+          "equationSum": 1440,
           "isEquationBalanced": true,
           "status": "resolved-reconciled"
         },
@@ -4037,30 +4112,32 @@
         },
         {
           "metric": "notOuts",
-          "referenceTarget": 48,
+          "referenceTarget": 49,
           "includedArchive": 47,
-          "unavailableReferenceMatches": 1,
+          "unavailableReferenceMatches": 2,
           "verifiedMatchCorrections": 0,
           "contributingMatchIds": [
+            "5065 (2026-12-19)",
             "1384390 (2023-10-11)"
           ],
-          "explanation": "Not-outs in missing matches (1)",
-          "equationSum": 48,
+          "explanation": "Not-outs in missing matches (2)",
+          "equationSum": 49,
           "isEquationBalanced": true,
           "status": "resolved-reconciled"
         },
         {
           "metric": "dismissals",
-          "referenceTarget": 262,
+          "referenceTarget": 263,
           "includedArchive": 260,
-          "unavailableReferenceMatches": 2,
+          "unavailableReferenceMatches": 3,
           "verifiedMatchCorrections": 0,
           "contributingMatchIds": [
+            "5064 (2026-12-16)",
             "5063 (2026-12-13)",
             "1144510 (2019-06-22)"
           ],
-          "explanation": "Dismissals in missing matches (2)",
-          "equationSum": 262,
+          "explanation": "Dismissals in missing matches (3)",
+          "equationSum": 263,
           "isEquationBalanced": true,
           "status": "resolved-reconciled"
         }
@@ -4068,7 +4145,7 @@
       "reconciliationClassification": "complete-reconciliation",
       "discrepancyAttribution": {
         "reasonCode": "unavailable/withheld-source-matches",
-        "description": "Cricsheet open repository covers 318 of 323 matches (307 batted + 11 DNB). The remaining 5 official match scorecards (258 runs) are absent from public Cricsheet archives. All boundary differences are reconciled at delivery level with verified non_boundary metadata.",
+        "description": "Cricsheet open repository covers 318 of 325 matches (307 batted + 11 DNB). The remaining 7 official match scorecards (376 runs) are absent from public Cricsheet archives. All boundary differences are reconciled at delivery level with verified non_boundary metadata.",
         "unresolvedAmbiguities": 0,
         "parserFailures": 0
       }

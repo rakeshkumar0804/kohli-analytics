@@ -2,7 +2,7 @@
 
 - **Report Version**: `4.0.0`
 - **Dataset ID**: `cricsheet-male-limited-overs`
-- **Generated At**: `2026-12-15T17:34:07.391Z`
+- **Generated At**: `2026-12-25T18:20:25.610Z`
 - **Player**: Virat Kohli (Cricsheet: `ba607b88`, ESPNcricinfo: `253802`)
 - **Trust Status**: `CAREER AGGREGATES VERIFIED; DELIVERY COVERAGE PARTIAL`
 
@@ -19,9 +19,9 @@
 
 ## Explicit Coverage Summary
 
-- **Overall Matches**: 436 of 448 reference matches (97.32% coverage, 12 unavailable matches)
-- **Overall Batting Innings**: 419 of 427 reference innings (98.13% coverage, 8 unavailable batting innings)
-- **ODI Coverage**: 318 of 323 matches (98.45%), 307 of 310 innings (99.03%)
+- **Overall Matches**: 436 of 450 reference matches (96.89% coverage, 14 unavailable matches)
+- **Overall Batting Innings**: 419 of 429 reference innings (97.67% coverage, 10 unavailable batting innings)
+- **ODI Coverage**: 318 of 325 matches (97.85%), 307 of 312 innings (98.4%)
 - **T20I Coverage**: 118 of 125 matches (94.4%), 112 of 117 innings (95.73%)
 
 ---
@@ -32,22 +32,24 @@
 
 | Metric | Canonical Reference (Target) | Ingested Archive | Unavailable Matches | Verified Corrections | Reconciled Sum | Equation Balance | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **matches** | 323 | 318 | 5 | 0 | 323 | `318 + 5 + 0 = 323` | resolved-reconciled |
-| **innings** | 310 | 307 | 3 | 0 | 310 | `307 + 3 + 0 = 310` | resolved-reconciled |
-| **runs** | 15331 | 15073 | 258 | 0 | 15331 | `15073 + 258 + 0 = 15331` | resolved-reconciled |
-| **ballsFaced** | 16176 | 15961 | 215 | 0 | 16176 | `15961 + 215 + 0 = 16176` | resolved-reconciled |
-| **centuries** | 56 | 55 | 1 | 0 | 56 | `55 + 1 + 0 = 56` | resolved-reconciled |
+| **matches** | 325 | 318 | 7 | 0 | 325 | `318 + 7 + 0 = 325` | resolved-reconciled |
+| **innings** | 312 | 307 | 5 | 0 | 312 | `307 + 5 + 0 = 312` | resolved-reconciled |
+| **runs** | 15449 | 15073 | 376 | 0 | 15449 | `15073 + 376 + 0 = 15449` | resolved-reconciled |
+| **ballsFaced** | 16299 | 15961 | 338 | 0 | 16299 | `15961 + 338 + 0 = 16299` | resolved-reconciled |
+| **centuries** | 57 | 55 | 2 | 0 | 57 | `55 + 2 + 0 = 57` | resolved-reconciled |
 | **fifties** | 80 | 78 | 2 | 0 | 80 | `78 + 2 + 0 = 80` | resolved-reconciled |
 | **ducks** | 20 | 20 | 0 | 0 | 20 | `20 + 0 + 0 = 20` | resolved-reconciled |
-| **fours** | 1430 | 1405 | 25 | 0 | 1430 | `1405 + 25 + 0 = 1430` | resolved-reconciled |
+| **fours** | 1440 | 1405 | 35 | 0 | 1440 | `1405 + 35 + 0 = 1440` | resolved-reconciled |
 | **sixes** | 188 | 182 | 6 | 0 | 188 | `182 + 6 + 0 = 188` | resolved-reconciled |
-| **notOuts** | 48 | 47 | 1 | 0 | 48 | `47 + 1 + 0 = 48` | resolved-reconciled |
-| **dismissals** | 262 | 260 | 2 | 0 | 262 | `260 + 2 + 0 = 262` | resolved-reconciled |
+| **notOuts** | 49 | 47 | 2 | 0 | 49 | `47 + 2 + 0 = 49` | resolved-reconciled |
+| **dismissals** | 263 | 260 | 3 | 0 | 263 | `260 + 3 + 0 = 263` | resolved-reconciled |
 
 ### Missing Reference Matches for ODI
 
 | Match ID | Date | Opponent | Event | Appearance | Batted/DNB | R (B) | 4s | 6s | 50/100 | Dismissal | Reason |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| [5065](https://www.espncricinfo.com/series/sri-lanka-tour-of-india-2026/india-vs-sri-lanka-3rd-odi/full-scorecard) | 2026-12-19 | Sri Lanka | Sri Lanka tour of India 2026 (3rd ODI) | Yes | Batted | 107 (111) | 9 | 0 | 100 | not out | Match played 2026-12-19; not yet published in Cricsheet odis_male_json.zip |
+| [5064](https://www.espncricinfo.com/series/sri-lanka-tour-of-india-2026/india-vs-sri-lanka-2nd-odi/full-scorecard) | 2026-12-16 | Sri Lanka | Sri Lanka tour of India 2026 (2nd ODI) | Yes | Batted | 11 (12) | 1 | 0 | - | c Dunith Wellalage b Dilshan Madushanka | Match played 2026-12-16; not yet published in Cricsheet odis_male_json.zip |
 | [5063](https://www.espncricinfo.com/series/sri-lanka-tour-of-india-2026/india-vs-sri-lanka-1st-odi/full-scorecard) | 2026-12-13 | Sri Lanka | Sri Lanka tour of India 2026 (1st ODI) | Yes | Batted | 136 (96) | 14 | 6 | 100 | c Asitha Fernando b Dunith Wellalage | Match played 2026-12-13; not yet published in Cricsheet odis_male_json.zip |
 | [5060](https://www.espncricinfo.com/series/india-tour-of-new-zealand-2026/new-zealand-vs-india-3rd-odi-5060/full-scorecard) | 2026-11-10 | New Zealand | India tour of New Zealand 2026 (3rd ODI) | Yes | DNB | DNB | 0 | 0 | - | Match abandoned without a ball bowled (Rain) | Match scheduled 2026-11-10; abandoned due to persistent rain; included in official match count |
 | [1144510](https://www.espncricinfo.com/series/icc-cricket-world-cup-2019-1144415/afghanistan-vs-india-28th-match-1144510/full-scorecard) | 2019-06-22 | Afghanistan | ICC Cricket World Cup 2019 (28th Match) | Yes | Batted | 67 (63) | 5 | 0 | 50 | c Rahmat Shah b Mohammad Nabi | Excluded from odis_male_json.zip due to Cricsheet archive partitioning of Afghanistan ODI matches |
@@ -64,9 +66,9 @@
 
 **Dismissal Invariant Verification for ODI**:
 - Ingested Archive: $\text{innings} (307) - \text{notOuts} (47) = 260 \equiv \text{dismissals} (260)$
-- Unavailable Matches: $\text{innings} (3) - \text{notOuts} (1) = 2 \equiv \text{dismissals} (2)$
-- Reconstructed Career: $\text{innings} (310) - \text{notOuts} (48) = 262 \equiv \text{dismissals} (262)$
-- Canonical Reference: $\text{innings} (310) - \text{notOuts} (48) = 262 \equiv \text{dismissals} (262)$
+- Unavailable Matches: $\text{innings} (5) - \text{notOuts} (2) = 3 \equiv \text{dismissals} (3)$
+- Reconstructed Career: $\text{innings} (312) - \text{notOuts} (49) = 263 \equiv \text{dismissals} (263)$
+- Canonical Reference: $\text{innings} (312) - \text{notOuts} (49) = 263 \equiv \text{dismissals} (263)$
 
 ## T20I Format Reconciliation Ledger
 
@@ -211,7 +213,7 @@
 
 - **Present & Included**: 436 matches
 - **Present but DNB**: 17 matches
-- **Unavailable in Cricsheet**: 13 matches (ODI: 5, T20I: 8)
+- **Unavailable in Cricsheet**: 15 matches (ODI: 7, T20I: 8)
 - **Abandoned / No-Result Matches**: 8 matches
 - **Duplicates Detected**: 0
 - **Unresolved Discrepancies**: 0

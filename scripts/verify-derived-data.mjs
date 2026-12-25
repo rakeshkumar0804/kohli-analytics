@@ -144,10 +144,10 @@ async function main() {
     if (!artifact.coverage) {
       errors.push('Artifact missing coverage metadata');
     } else {
-      if (artifact.coverage.referenceMatches !== 448 || artifact.coverage.archiveMatches !== 436 || artifact.coverage.missingMatches !== 12) {
+      if (artifact.coverage.referenceMatches !== 450 || artifact.coverage.archiveMatches !== 436 || artifact.coverage.missingMatches !== 14) {
         errors.push(`Artifact match coverage counts mismatch: ref=${artifact.coverage.referenceMatches}, arch=${artifact.coverage.archiveMatches}, missing=${artifact.coverage.missingMatches}`);
       }
-      if (artifact.coverage.referenceBattingInnings !== 427 || artifact.coverage.archiveBattingInnings !== 419 || artifact.coverage.missingBattingInnings !== 8) {
+      if (artifact.coverage.referenceBattingInnings !== 429 || artifact.coverage.archiveBattingInnings !== 419 || artifact.coverage.missingBattingInnings !== 10) {
         errors.push(`Artifact innings coverage counts mismatch: ref=${artifact.coverage.referenceBattingInnings}, arch=${artifact.coverage.archiveBattingInnings}, missing=${artifact.coverage.missingBattingInnings}`);
       }
       if (!artifact.coverage.formats?.ODI || !artifact.coverage.formats?.T20I) {

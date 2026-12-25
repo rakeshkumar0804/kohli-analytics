@@ -19,16 +19,16 @@ const INDEPENDENT_CAREER_BENCHMARKS = {
     lastMatch: '2025-01-03',
   },
   odi: {
-    runs: 15331,
-    innings: 310,
-    notOuts: 48,
-    dismissals: 262,
-    ballsFaced: 16176,
-    expectedAvg: 58.52, // 15331 / 262 = 58.51526... -> 58.52
-    expectedSR: 94.78,  // (15331 / 16176) * 100 = 94.7762... -> 94.78
-    centuries: 56,
+    runs: 15449,
+    innings: 312,
+    notOuts: 49,
+    dismissals: 263,
+    ballsFaced: 16299,
+    expectedAvg: 58.74, // 15449 / 263 = 58.74144... -> 58.74
+    expectedSR: 94.78,  // (15449 / 16299) * 100 = 94.7849... -> 94.78
+    centuries: 57,
     fifties: 80,
-    lastMatch: '2026-12-13',
+    lastMatch: '2026-12-19',
   },
   t20i: {
     runs: 4188,
@@ -141,47 +141,47 @@ it('verifies cross-format international sum invariants', () => {
     INDEPENDENT_CAREER_BENCHMARKS.test.runs +
     INDEPENDENT_CAREER_BENCHMARKS.odi.runs +
     INDEPENDENT_CAREER_BENCHMARKS.t20i.runs;
-  assert.equal(seniorRuns, 28749, 'Senior international career runs invariant');
-  assert.equal(careerStats.overall.runs, 28749, 'careerStats.overall runs invariant');
+  assert.equal(seniorRuns, 28867, 'Senior international career runs invariant');
+  assert.equal(careerStats.overall.runs, 28867, 'careerStats.overall runs invariant');
 
   const seniorInnings =
     INDEPENDENT_CAREER_BENCHMARKS.test.innings +
     INDEPENDENT_CAREER_BENCHMARKS.odi.innings +
     INDEPENDENT_CAREER_BENCHMARKS.t20i.innings;
-  assert.equal(seniorInnings, 637, 'Senior international career innings invariant');
-  assert.equal(careerStats.overall.innings, 637, 'careerStats.overall innings invariant');
+  assert.equal(seniorInnings, 639, 'Senior international career innings invariant');
+  assert.equal(careerStats.overall.innings, 639, 'careerStats.overall innings invariant');
 
   const seniorDismissals =
     INDEPENDENT_CAREER_BENCHMARKS.test.dismissals +
     INDEPENDENT_CAREER_BENCHMARKS.odi.dismissals +
     INDEPENDENT_CAREER_BENCHMARKS.t20i.dismissals;
-  assert.equal(seniorDismissals, 545, 'Senior international career dismissals invariant');
-  assert.equal(careerStats.overall.dismissals, 545, 'careerStats.overall dismissals invariant');
+  assert.equal(seniorDismissals, 546, 'Senior international career dismissals invariant');
+  assert.equal(careerStats.overall.dismissals, 546, 'careerStats.overall dismissals invariant');
 
   const seniorBalls =
     INDEPENDENT_CAREER_BENCHMARKS.test.ballsFaced +
     INDEPENDENT_CAREER_BENCHMARKS.odi.ballsFaced +
     INDEPENDENT_CAREER_BENCHMARKS.t20i.ballsFaced;
-  assert.equal(seniorBalls, 35840, 'Senior international career balls faced invariant');
-  assert.equal(careerStats.overall.ballsFaced, 35840, 'careerStats.overall ballsFaced invariant');
+  assert.equal(seniorBalls, 35963, 'Senior international career balls faced invariant');
+  assert.equal(careerStats.overall.ballsFaced, 35963, 'careerStats.overall ballsFaced invariant');
 
   const seniorAvg = Math.round((seniorRuns / seniorDismissals) * 100) / 100;
-  assert.equal(seniorAvg, 52.75, 'Senior international career average invariant');
-  assert.equal(careerStats.overall.average, 52.75, 'careerStats.overall average invariant');
+  assert.equal(seniorAvg, 52.87, 'Senior international career average invariant');
+  assert.equal(careerStats.overall.average, 52.87, 'careerStats.overall average invariant');
 
   const seniorSR = Math.round((seniorRuns / seniorBalls) * 10000) / 100;
-  assert.equal(seniorSR, 80.21, 'Senior international career strike rate invariant');
-  assert.equal(careerStats.overall.strikeRate, 80.21, 'careerStats.overall strikeRate invariant');
+  assert.equal(seniorSR, 80.27, 'Senior international career strike rate invariant');
+  assert.equal(careerStats.overall.strikeRate, 80.27, 'careerStats.overall strikeRate invariant');
 });
 
 it('audits delivery archive coverage against complete career records', () => {
   const cov = artifact.coverage.formats;
 
-  // ODI: 307 archived delivery innings out of 310 career batting innings
-  assert.equal(cov.ODI.referenceInnings, 310, 'ODI career reference innings');
+  // ODI: 307 archived delivery innings out of 312 career batting innings
+  assert.equal(cov.ODI.referenceInnings, 312, 'ODI career reference innings');
   assert.equal(cov.ODI.archiveInnings, 307, 'ODI archived delivery innings');
-  assert.equal(cov.ODI.missingInnings, 3, 'ODI missing innings cataloged');
-  assert.equal(cov.ODI.inningsCoveragePercent, 99.03, 'ODI archive coverage percent');
+  assert.equal(cov.ODI.missingInnings, 5, 'ODI missing innings cataloged');
+  assert.equal(cov.ODI.inningsCoveragePercent, 98.4, 'ODI archive coverage percent');
 
   // T20I: 112 archived delivery innings out of 117 career batting innings (NOT 100% complete)
   assert.equal(cov.T20I.referenceInnings, 117, 'T20I career reference innings');

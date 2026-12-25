@@ -97,7 +97,7 @@ export const opponentData: OpponentStats[] = [
   { country: 'New Zealand', code: 'NZ', latitude: -40.9, longitude: 174.9, matches: 60,  innings: 73,  notOuts: 6,  dismissals: 67,  runs: 3167, avg: 47.26, centuries: 10, fifties: 16, highScore: '211',  dominanceScore: 78 },
   { country: 'Pakistan',    code: 'PK', latitude:  30.4, longitude:  69.3, matches: 28,  innings: 28,  notOuts: 8,  dismissals: 20,  runs: 1270, avg: 63.50, centuries: 4,  fifties: 7,  highScore: '183',  dominanceScore: 90 },
   { country: 'South Africa', code: 'ZA', latitude: -28.5, longitude: 24.7, matches: 64,  innings: 73,  notOuts: 12, dismissals: 61,  runs: 3608, avg: 59.14, centuries: 10, fifties: 17, highScore: '254*', dominanceScore: 92 },
-  { country: 'Sri Lanka',   code: 'LK', latitude:   7.9, longitude:  80.7, matches: 76,  innings: 80,  notOuts: 14, dismissals: 66,  runs: 4212, avg: 63.82, centuries: 16, fifties: 18, highScore: '243',  dominanceScore: 94 },
+  { country: 'Sri Lanka',   code: 'LK', latitude:   7.9, longitude:  80.7, matches: 78,  innings: 82,  notOuts: 15, dismissals: 67,  runs: 4330, avg: 64.63, centuries: 17, fifties: 18, highScore: '243',  dominanceScore: 94 },
   { country: 'West Indies',  code: 'WI', latitude:  17.1, longitude: -61.8, matches: 74,  innings: 76,  notOuts: 11, dismissals: 65,  runs: 3989, avg: 61.37, centuries: 13, fifties: 23, highScore: '200',  dominanceScore: 95 },
   { country: 'Zimbabwe',    code: 'ZW', latitude: -19.0, longitude:  29.2, matches: 11,  innings: 8,   notOuts: 2,  dismissals: 6,   runs: 305,  avg: 50.83, centuries: 1,  fifties: 1,  highScore: '115*', dominanceScore: 85 },
 ];
@@ -111,12 +111,12 @@ export const legendsData: LegendStats[] = [
     name: 'Virat Kohli',
     shortName: 'Kohli',
     country: 'India',
-    odiAvg: 58.52,
+    odiAvg: 58.74,
     testAvg: 46.85,
     t20Avg: 48.70,
-    odiCenturies: 56,
+    odiCenturies: 57,
     testCenturies: 30,
-    odiRuns: 15331,
+    odiRuns: 15449,
     testRuns: 9230,
     chaseAvg: 65.0,
     knockoutAvg: 68.4,
@@ -219,14 +219,14 @@ export const legendsData: LegendStats[] = [
 // ============================================================
 export const heroStatsByFormat = {
   ALL: [
-    { value: 28749, label: 'International Runs', subtext: 'Test + ODI + T20I combined', decimals: 0 },
-    { value: 87,    label: 'International Centuries', subtext: '56 ODI, 30 Test, 1 T20I', decimals: 0 },
-    { value: 52.75, label: 'Combined Average', subtext: '571 Matches (Test + ODI + T20I)', decimals: 2 },
+    { value: 28867, label: 'International Runs', subtext: 'Test + ODI + T20I combined', decimals: 0 },
+    { value: 88,    label: 'International Centuries', subtext: '57 ODI, 30 Test, 1 T20I', decimals: 0 },
+    { value: 52.87, label: 'Combined Average', subtext: '573 Matches (Test + ODI + T20I)', decimals: 2 },
   ],
   ODI: [
-    { value: 15331, label: 'ODI Career Runs', subtext: '323 ODIs (310 Innings, 94.78 SR)', decimals: 0 },
-    { value: 56,    label: 'ODI Centuries', subtext: 'Most ODI 100s in history', decimals: 0 },
-    { value: 58.52, label: 'ODI Batting Average', subtext: 'Most ODI Centuries in History', decimals: 2 },
+    { value: 15449, label: 'ODI Career Runs', subtext: '325 ODIs (312 Innings, 94.78 SR)', decimals: 0 },
+    { value: 57,    label: 'ODI Centuries', subtext: 'Most ODI 100s in history', decimals: 0 },
+    { value: 58.74, label: 'ODI Batting Average', subtext: 'Most ODI Centuries in History', decimals: 2 },
   ],
   Test: [
     { value: 9230,  label: 'Test Career Runs', subtext: '123 Tests (210 Innings, 55.58 SR)', decimals: 0 },
@@ -244,8 +244,8 @@ export const heroStatsByFormat = {
 // CAREER STATS — All formats (Verified Official Table)
 // ============================================================
 export const careerStats = {
-  overall: { matches: 571, innings: 637, notOuts: 92, dismissals: 545, runs: 28749, centuries: 87, fifties: 149, average: 52.75, strikeRate: 80.21, ballsFaced: 35840, ducks: 42, fours: 2826, sixes: 342, catches: 344, highScore: 254 },
-  odi: { matches: 323, innings: 310, notOuts: 48, dismissals: 262, runs: 15331, average: 58.52, strikeRate: 94.78, centuries: 56, fifties: 80, highScore: 183, ballsFaced: 16176, fours: 1430, sixes: 188, ducks: 20, catches: 169 },
+  overall: { matches: 573, innings: 639, notOuts: 93, dismissals: 546, runs: 28867, centuries: 88, fifties: 149, average: 52.87, strikeRate: 80.27, ballsFaced: 35963, ducks: 42, fours: 2836, sixes: 342, catches: 344, highScore: 254 },
+  odi: { matches: 325, innings: 312, notOuts: 49, dismissals: 263, runs: 15449, average: 58.74, strikeRate: 94.78, centuries: 57, fifties: 80, highScore: 183, ballsFaced: 16299, fours: 1440, sixes: 188, ducks: 20, catches: 169 },
   test: { matches: 123, innings: 210, notOuts: 13, dismissals: 197, runs: 9230, average: 46.85, strikeRate: 55.58, centuries: 30, fifties: 31, highScore: 254, ballsFaced: 16608, fours: 1027, sixes: 30, ducks: 15, catches: 121 },
   t20i: { matches: 125, innings: 117, notOuts: 31, dismissals: 86, runs: 4188, average: 48.70, strikeRate: 137.04, centuries: 1, fifties: 38, highScore: 122, ballsFaced: 3056, fours: 369, sixes: 124, ducks: 7, catches: 54 },
   ipl: { matches: 283, innings: 275, notOuts: 44, dismissals: 231, runs: 9336, average: 40.42, strikeRate: 134.8, centuries: 9, fifties: 68, highScore: 113, ballsFaced: 6926, fours: 844, sixes: 316 },

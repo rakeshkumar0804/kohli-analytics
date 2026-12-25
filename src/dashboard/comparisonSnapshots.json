@@ -217,7 +217,7 @@
   },
   "kohli": {
     "source": "https://www.cricbuzz.com/profiles/1413/virat-kohli",
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-19",
     "formats": {
       "Test": {
         "innings": 210,
@@ -230,14 +230,14 @@
         "lastMatch": "2025-01-03"
       },
       "ODI": {
-        "innings": 310,
-        "runs": 15331,
-        "balls": 16176,
-        "notOuts": 48,
-        "battingAvg": 58.52,
+        "innings": 312,
+        "runs": 15449,
+        "balls": 16299,
+        "notOuts": 49,
+        "battingAvg": 58.74,
         "strikeRate": 94.78,
-        "centuries": 56,
-        "lastMatch": "2026-12-13"
+        "centuries": 57,
+        "lastMatch": "2026-12-19"
       },
       "T20I": {
         "innings": 117,
