@@ -282,7 +282,7 @@ npm run data:refresh        # Complete end-to-end pipeline
 
 ## 📜 License & Attribution
 
-- **Source Code** — MIT License
+- **Source Code** — no `LICENSE` file is currently included in this repository
 - **Ball-by-Ball Data** — [Cricsheet](https://cricsheet.org/) by Stephen Rushe (CC-BY 4.0 / ODbL 1.0)
 - **Career Aggregates** — ESPNcricinfo Statsguru & official public scorecards
 
