@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kohli-analytics.vercel.app/sitemap.xml
