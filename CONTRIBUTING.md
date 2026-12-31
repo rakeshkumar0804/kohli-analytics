@@ -18,6 +18,7 @@ Copy `.env.example` to `.env.local` only if you need the optional live-fixtures 
 ```bash
 npm test                      # analytics unit/regression tests
 npm run test:data-integration
+npm run test:experience       # dashboard, discovery, quiz and archive model tests
 npm run lint
 npm run build
 ```
